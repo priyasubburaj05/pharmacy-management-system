@@ -32,7 +32,7 @@ $availability="";
 <div class="inner_container">
     <?php
         if(isset($_POST['fetch_btn'])){
-            $stock_id = $_POST['stock_id'];
+            $stock_id = (int)$_POST['stock_id'];
             if($stock_id=="")
             {
                 echo '<script type="text/javascript">alert("enetr stockid to get drug details")</script>';
